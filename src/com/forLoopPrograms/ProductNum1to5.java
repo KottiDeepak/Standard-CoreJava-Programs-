@@ -1,4 +1,4 @@
-package com.nit.forLoopPrograms;
+package com.forLoopPrograms;
 
 public class ProductNum1to5 {
 

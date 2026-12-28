@@ -1,4 +1,4 @@
-package com.nit.forLoopPrograms;
+package com.forLoopPrograms;
 
 public class SumOfTheNum1to5 {
 	

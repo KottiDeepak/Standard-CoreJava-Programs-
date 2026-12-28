@@ -1,4 +1,4 @@
-package com.nit.forLoopPrograms;
+package com.forLoopPrograms;
 
 public class PrintNUm10to1 {
 	public static void main(String[] args) {

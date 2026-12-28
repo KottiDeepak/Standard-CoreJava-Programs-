@@ -1,4 +1,4 @@
-package com.nit.forLoopPrograms;
+package com.forLoopPrograms;
 
 import java.util.Scanner;
 
